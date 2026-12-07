@@ -40,3 +40,13 @@ A free GitHub Actions workflow builds a debug APK:
 5. Extract the ZIP to get `app-debug.apk`.
 
 The APK is currently an unsigned debug build for personal testing, not a Play Store release.
+
+
+## Community prompt packs
+
+PromptVault also maintains a separate catalogue of external prompt collections. The first entry is the **prompts.chat Community Pack**.
+
+- [Open the Community Pack catalogue](Community/README.md)
+- [Download the prompts.chat CSV](https://github.com/f/prompts.chat/raw/refs/heads/main/prompts.csv)
+
+The community dataset is separate from your personal PromptVault library. It is not automatically imported into browser or APK storage.
