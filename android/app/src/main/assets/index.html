@@ -18,6 +18,7 @@
       <nav class="nav-list" aria-label="Prompt filters">
         <button class="nav-item active" data-filter="all"><span>▦</span> All prompts <span class="nav-count" id="allCount">0</span></button>
         <button class="nav-item" data-filter="favorites"><span>☆</span> Favorites</button>
+        <button class="nav-item" data-filter="community"><span>🌐</span> Community library <span class="nav-count" id="communityCount">CSV</span></button>
       </nav>
       <div class="nav-label category-heading">CATEGORIES</div>
       <nav class="nav-list" id="categoryList"></nav>
@@ -60,7 +61,8 @@
         <div class="stat-card"><span class="stat-icon">▧</span><div><strong id="statCategories">0</strong><small>Categories</small></div></div>
       </section>
 
-      <div class="section-heading"><div><h2 id="listHeading">Your prompts</h2><span id="resultCount" class="result-count">0 items</span></div></div>
+      <div class="section-heading"><div><h2 id="listHeading">Your prompts</h2><span id="resultCount" class="result-count">0 items</span></div><div id="communityActions" class="community-actions" hidden><button class="secondary-button" id="selectVisibleBtn">Select visible</button><button class="primary-button" id="importSelectedBtn" disabled>Import selected (0)</button></div></div>
+      <div id="communityNotice" class="community-notice" hidden><span>Community dataset · prompts.chat · Loaded only when opened</span><button id="loadCommunityBtn" class="secondary-button">Load community prompts</button></div>
       <section id="promptGrid" class="prompt-grid" aria-live="polite"></section>
       <footer class="footer-note">PromptVault <span>•</span> Your prompts stay in your browser on this device.</footer>
     </main>
